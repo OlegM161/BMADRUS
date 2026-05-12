@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "updated": "2026-05-11T18:24:27.190Z",
+  "files": [
+    {
+      "path": "fixtures/baseline-lifecycle/prd-rus-header.md",
+      "sha256": "7cb6825aa9ed59f6c914912d0af952ffb20f482cad3dd7028135fd7f0b22209a"
+    },
+    {
+      "path": "fixtures/baseline-lifecycle/sprint-rus-snippet.yaml",
+      "sha256": "2d903443918be718590210c7b54009b1f90fe131a1815e8d274832ded5fad383"
+    }
+  ]
+}

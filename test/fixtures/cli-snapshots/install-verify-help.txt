@@ -1,0 +1,7 @@
+Usage: bmadrus-install verify [options]
+
+Сверить хеши установленных управляемых файлов с installed-manifest.json
+
+Опции:
+  -t, --target <dir>
+  -h, --help          Показать справку для команды

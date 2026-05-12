@@ -1,0 +1,38 @@
+{
+  "$id": "https://bmadrus.local/schemas/managed-paths.schema.json",
+  "title": "BMADRUS managed-paths manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "paths"],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Версия формата манифеста"
+    },
+    "paths": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "allOf": [
+          {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[^\\\\]+$",
+            "not": {
+              "type": "string",
+              "pattern": "(^\\.\\./)|(/\\.\\./)|(^\\.\\.$)|(\\*\\?\\[\\])"
+            }
+          },
+          {
+            "not": {
+              "type": "string",
+              "pattern": "^_bmad/custom(/|$)"
+            }
+          }
+        ]
+      },
+      "description": "Пути относительно корня целевого проекта (POSIX, без обратных слешей и без ..). Маски не поддерживаются. Префикс _bmad/custom запрещён."
+    }
+  }
+}

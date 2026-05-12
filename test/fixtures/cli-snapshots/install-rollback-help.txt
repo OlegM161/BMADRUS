@@ -1,0 +1,8 @@
+Usage: bmadrus-install rollback [options]
+
+Восстановить состояние из резервной копии (последней или указанной --backup-id)
+
+Опции:
+  -t, --target <dir>
+  --backup-id <id>    иначе берётся latest из state
+  -h, --help          Показать справку для команды

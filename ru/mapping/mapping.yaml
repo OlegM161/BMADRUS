@@ -1,0 +1,482 @@
+mapping_version: '1'
+rows:
+  - upstream_path: bmad-release/src/bmm-skills/1-analysis/bmad-product-brief/agents/artifact-analyzer.md
+    upstream_digest: 44b2c7f238c2115b84b798c161825a54c3490e6f4d6ce45e4aece6943794be47
+    ru_path: ru/source/bmm-skills/1-analysis/bmad-product-brief/agents/artifact-analyzer.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/1-analysis/bmad-product-brief/agents/opportunity-reviewer.md
+    upstream_digest: 38109277671f75c0fdab70ec76043845e546204b39c28d453d0b8484c9801e6c
+    ru_path: ru/source/bmm-skills/1-analysis/bmad-product-brief/agents/opportunity-reviewer.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/1-analysis/bmad-product-brief/agents/skeptic-reviewer.md
+    upstream_digest: def9a9dc26ab510de3330968e2369b5cb9ab03d887fe8d03706fd2dbc5b4faf1
+    ru_path: ru/source/bmm-skills/1-analysis/bmad-product-brief/agents/skeptic-reviewer.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/1-analysis/bmad-product-brief/agents/web-researcher.md
+    upstream_digest: f258601592f37448d410bf95f885a9678188fe567c204449e70d3e61708f3c2a
+    ru_path: ru/source/bmm-skills/1-analysis/bmad-product-brief/agents/web-researcher.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/1-analysis/bmad-product-brief/bmad-manifest.json
+    upstream_digest: e39fc3c0412cbf16ce0e58fab837bc757e46393ad6a82276f2b5c617ad22f22b
+    ru_path: ru/source/bmm-skills/1-analysis/bmad-product-brief/bmad-manifest.json
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/1-analysis/bmad-product-brief/customize.toml
+    upstream_digest: 897f109b50c5b9c917ce6a8082eb7b4257f388f6610534354383af1f5287f75d
+    ru_path: ru/source/bmm-skills/1-analysis/bmad-product-brief/customize.toml
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/1-analysis/bmad-product-brief/prompts/contextual-discovery.md
+    upstream_digest: 7244ef37f9043beebd50e0915efe8307c1b3a86e9442b7a5e15e270924e5a0d5
+    ru_path: ru/source/bmm-skills/1-analysis/bmad-product-brief/prompts/contextual-discovery.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/1-analysis/bmad-product-brief/prompts/draft-and-review.md
+    upstream_digest: e2ddd98557d588de308bd653f634028db32fef265d32c68a38f073b2f75061bc
+    ru_path: ru/source/bmm-skills/1-analysis/bmad-product-brief/prompts/draft-and-review.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/1-analysis/bmad-product-brief/prompts/finalize.md
+    upstream_digest: 511f437ca086dbdc3979ff8a950b9de0fb05fb45e36327cdaab09d7e51deaf88
+    ru_path: ru/source/bmm-skills/1-analysis/bmad-product-brief/prompts/finalize.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/1-analysis/bmad-product-brief/prompts/guided-elicitation.md
+    upstream_digest: 552d6e4f9ea8f3cd32013b240ff68630bc4289016a8cb9a90dc54eff56c56613
+    ru_path: ru/source/bmm-skills/1-analysis/bmad-product-brief/prompts/guided-elicitation.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/1-analysis/bmad-product-brief/resources/brief-template.md
+    upstream_digest: 620f463911d886fd9c17b8e76cd1a00e642b96566dd4c0f9a1d4551b512b04a8
+    ru_path: ru/source/bmm-skills/1-analysis/bmad-product-brief/resources/brief-template.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/1-analysis/bmad-product-brief/SKILL.md
+    upstream_digest: 722cbf0ff6c700e3c8034e477e1ace8b02d9f09cb3f58df32a8f51d3b39b10ec
+    ru_path: ru/source/bmm-skills/1-analysis/bmad-product-brief/SKILL.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/2-plan-workflows/bmad-create-prd/customize.toml
+    upstream_digest: 192469c6300b8c089312b87bfa943d3c865244bdb268366264367226d82fd287
+    ru_path: ru/source/bmm-skills/2-plan-workflows/bmad-create-prd/customize.toml
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/2-plan-workflows/bmad-create-prd/data/domain-complexity.csv
+    upstream_digest: 4b0d69891b11300bd9228ccfa84a508e76cb702e7abddfc394c5e98d7d3680e1
+    ru_path: ru/source/bmm-skills/2-plan-workflows/bmad-create-prd/data/domain-complexity.csv
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/2-plan-workflows/bmad-create-prd/data/prd-purpose.md
+    upstream_digest: 8c49b3da98b13048ef3c9a2a51fa97747976fe7f4858bf03c63a79c1c7310110
+    ru_path: ru/source/bmm-skills/2-plan-workflows/bmad-create-prd/data/prd-purpose.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/2-plan-workflows/bmad-create-prd/data/project-types.csv
+    upstream_digest: 2ea18a3e100f51cf26f0311949e7b7f76c6005e85271df0afd8d1b5632faaf57
+    ru_path: ru/source/bmm-skills/2-plan-workflows/bmad-create-prd/data/project-types.csv
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/2-plan-workflows/bmad-create-prd/SKILL.md
+    upstream_digest: d0c655357eb36f4b5bb81c7ddeb9f14382957142455d7345716cda04612f3880
+    ru_path: ru/source/bmm-skills/2-plan-workflows/bmad-create-prd/SKILL.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-01-init.md
+    upstream_digest: 8e3fc03c830e2064971f719771dfe12eecd2bd654f56a7a5ac3cec1f2863e897
+    ru_path: ru/source/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-01-init.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-01b-continue.md
+    upstream_digest: ef8376bbff7a3d5e6f8e9e0852de85937f0626cd9149ed674a642cfad3fb280b
+    ru_path: ru/source/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-01b-continue.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-02-discovery.md
+    upstream_digest: 19daa341dd260d4816b9b993c89b1c750cfc2fd8764d92cdeced77792735c997
+    ru_path: ru/source/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-02-discovery.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-02b-vision.md
+    upstream_digest: dcb56bf928ac764969e31cb72318c33f010c470ba6428663edf2f40a799718b6
+    ru_path: ru/source/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-02b-vision.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-02c-executive-summary.md
+    upstream_digest: 9acd7ad731c0bd3e9c769f3a5d9884bb1315848bd7fbb3ffb408c01845a1b521
+    ru_path: ru/source/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-02c-executive-summary.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-03-success.md
+    upstream_digest: 98dcd09d13eabacfc6dee019dfa30dfafcd9cc9ed3e9573141ff04a16715f427
+    ru_path: ru/source/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-03-success.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-04-journeys.md
+    upstream_digest: 309dcc867f59eeffb4f9af09637c07cc8d602e961aa7d0decbbee5b385040b20
+    ru_path: ru/source/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-04-journeys.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-05-domain.md
+    upstream_digest: 655cf2a04c62313f61daec1d7c47ed544b51b1d4ff5beedbfd09b2dec0d6a0d4
+    ru_path: ru/source/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-05-domain.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-06-innovation.md
+    upstream_digest: d2a5aeccc6d96f6bbe2b99ce087ed1ea5fb03f6b87312babebe9015dc784854c
+    ru_path: ru/source/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-06-innovation.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-07-project-type.md
+    upstream_digest: 341d55383eb65beca72ae2591c8c84dfc20a1dcf300dc07ffa658ef61ebce47b
+    ru_path: ru/source/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-07-project-type.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-08-scoping.md
+    upstream_digest: f62e99707dc4f5aba6d65ea5e5cb903b0d4bbcb8db4c7fd15ca6b5985adb5c27
+    ru_path: ru/source/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-08-scoping.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-09-functional.md
+    upstream_digest: 3b822a686f4d16334dec821f2245b7e88977730962bca16eb69abf85f5e43279
+    ru_path: ru/source/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-09-functional.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-10-nonfunctional.md
+    upstream_digest: ba48ec8df44a1357d0499a5292997ab8f815a880631f27c31cb56f50b85b961e
+    ru_path: ru/source/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-10-nonfunctional.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-11-polish.md
+    upstream_digest: 37237181e38b94d5b6820184f52433ca286dcc176aa12129584f7d3ae2d58305
+    ru_path: ru/source/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-11-polish.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-12-complete.md
+    upstream_digest: 162e7b08e67e9c75316b25afd58417aea0b8d9e9d4bc0e131aab437c9b4d59f5
+    ru_path: ru/source/bmm-skills/2-plan-workflows/bmad-create-prd/steps-c/step-12-complete.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/2-plan-workflows/bmad-create-prd/templates/prd-template.md
+    upstream_digest: d474ed4ecb6d4a627c9da54ed8d79f156671d7557a7e6a64c9f24c29b8216a71
+    ru_path: ru/source/bmm-skills/2-plan-workflows/bmad-create-prd/templates/prd-template.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/3-solutioning/bmad-create-architecture/architecture-decision-template.md
+    upstream_digest: 3ee60feb64da70751a2cd4af5aa4792d528b5f2d178894974aa4e1a700a3bb2a
+    ru_path: ru/source/bmm-skills/3-solutioning/bmad-create-architecture/architecture-decision-template.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/3-solutioning/bmad-create-architecture/customize.toml
+    upstream_digest: f2373d99329b4e88a83c47c2f6930368b7d26a48696b89128605ed3b50e3810a
+    ru_path: ru/source/bmm-skills/3-solutioning/bmad-create-architecture/customize.toml
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/3-solutioning/bmad-create-architecture/data/domain-complexity.csv
+    upstream_digest: e3d5b01acfdfd9b69d708c7e27f74f4e7366ed72bba16a401ad84a1690711336
+    ru_path: ru/source/bmm-skills/3-solutioning/bmad-create-architecture/data/domain-complexity.csv
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/3-solutioning/bmad-create-architecture/data/project-types.csv
+    upstream_digest: a2ae4c8f0b8f2dcfe8d6b71588e79dcfa209b54abb51e83382c483dc8a8f1683
+    ru_path: ru/source/bmm-skills/3-solutioning/bmad-create-architecture/data/project-types.csv
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/3-solutioning/bmad-create-architecture/SKILL.md
+    upstream_digest: 61823ad079d16479023a4fccae757bd46923daf6d50a4c75d1794fda76b080e8
+    ru_path: ru/source/bmm-skills/3-solutioning/bmad-create-architecture/SKILL.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/3-solutioning/bmad-create-architecture/steps/step-01-init.md
+    upstream_digest: 4fe0bfaa88cb607dd449099e5ec45935cbdfd992dff5a185c50500bc59db6090
+    ru_path: ru/source/bmm-skills/3-solutioning/bmad-create-architecture/steps/step-01-init.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/3-solutioning/bmad-create-architecture/steps/step-01b-continue.md
+    upstream_digest: 50bd4fa6cde1eed6b7f1dbdd5930c16efea425e9a4e39c4d4c5b2db40c451146
+    ru_path: ru/source/bmm-skills/3-solutioning/bmad-create-architecture/steps/step-01b-continue.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/3-solutioning/bmad-create-architecture/steps/step-02-context.md
+    upstream_digest: 39077aff30be57a21b3b5adacdafc8e0ed8700dd3d90d641431ab38eeb0ba2fc
+    ru_path: ru/source/bmm-skills/3-solutioning/bmad-create-architecture/steps/step-02-context.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/3-solutioning/bmad-create-architecture/steps/step-03-starter.md
+    upstream_digest: f400105bd1bae1d5980c666b3c9cc60da304f8b50c6568481f93c424f687b684
+    ru_path: ru/source/bmm-skills/3-solutioning/bmad-create-architecture/steps/step-03-starter.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/3-solutioning/bmad-create-architecture/steps/step-04-decisions.md
+    upstream_digest: 41716cf92eb2460d4ca785aad330af3fb41b8ca410b766041df42b5e2bcfbffb
+    ru_path: ru/source/bmm-skills/3-solutioning/bmad-create-architecture/steps/step-04-decisions.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/3-solutioning/bmad-create-architecture/steps/step-05-patterns.md
+    upstream_digest: ec2d7579aacb6c0d8db51235b6cdada3276f289f3bb8bf17fae7a5b03f37f3ce
+    ru_path: ru/source/bmm-skills/3-solutioning/bmad-create-architecture/steps/step-05-patterns.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/3-solutioning/bmad-create-architecture/steps/step-06-structure.md
+    upstream_digest: 716b78ac868b27d4f236d7f20c4a022b22ed727aa1d3286357b0af0798e4d196
+    ru_path: ru/source/bmm-skills/3-solutioning/bmad-create-architecture/steps/step-06-structure.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/3-solutioning/bmad-create-architecture/steps/step-07-validation.md
+    upstream_digest: 3ac7eb78afa1b2a1fb6ea6bfa6f8e6fa023b6de37d05b8a15a9d4af2fedc9999
+    ru_path: ru/source/bmm-skills/3-solutioning/bmad-create-architecture/steps/step-07-validation.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/3-solutioning/bmad-create-architecture/steps/step-08-complete.md
+    upstream_digest: da9a854c0377ad9be2fd43f5aab033dcbaba9d91bd3aada044d2ec3bddb791ec
+    ru_path: ru/source/bmm-skills/3-solutioning/bmad-create-architecture/steps/step-08-complete.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/3-solutioning/bmad-create-epics-and-stories/customize.toml
+    upstream_digest: 1ca9a9d83c183754e53eb16a20ebb190338ed757354a930d992e9d3288055220
+    ru_path: ru/source/bmm-skills/3-solutioning/bmad-create-epics-and-stories/customize.toml
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/3-solutioning/bmad-create-epics-and-stories/SKILL.md
+    upstream_digest: 3f5270aef50d589bfaec5c1e6be1c1763bc0b41093727619d0ec9ebcee10ec76
+    ru_path: ru/source/bmm-skills/3-solutioning/bmad-create-epics-and-stories/SKILL.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/3-solutioning/bmad-create-epics-and-stories/steps/step-01-validate-prerequisites.md
+    upstream_digest: 42ac40198223c7f35118a143e6472feecec7627a74094662fd3095da2aef0d89
+    ru_path: ru/source/bmm-skills/3-solutioning/bmad-create-epics-and-stories/steps/step-01-validate-prerequisites.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/3-solutioning/bmad-create-epics-and-stories/steps/step-02-design-epics.md
+    upstream_digest: 78e9d1618975a32070eaa582f293ecaa7c6f82164bc23fd39ac3ce4b85c9e9db
+    ru_path: ru/source/bmm-skills/3-solutioning/bmad-create-epics-and-stories/steps/step-02-design-epics.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/3-solutioning/bmad-create-epics-and-stories/steps/step-03-create-stories.md
+    upstream_digest: ba717ef72db102a3ff9c9f29d2719d923891fe38fc6283762663af4f3deacf82
+    ru_path: ru/source/bmm-skills/3-solutioning/bmad-create-epics-and-stories/steps/step-03-create-stories.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/3-solutioning/bmad-create-epics-and-stories/steps/step-04-final-validation.md
+    upstream_digest: 300450ca56b41f14893a4f7652a8c6d3595c7ebdc08f4c973bed30207e32d95e
+    ru_path: ru/source/bmm-skills/3-solutioning/bmad-create-epics-and-stories/steps/step-04-final-validation.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/3-solutioning/bmad-create-epics-and-stories/templates/epics-template.md
+    upstream_digest: d758d8118dc83dd92196c7f154dc9f1a1b07c1b56c731d0fda91f344352abfda
+    ru_path: ru/source/bmm-skills/3-solutioning/bmad-create-epics-and-stories/templates/epics-template.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/4-implementation/bmad-code-review/customize.toml
+    upstream_digest: f0f233c95cee1727a4ac118827487dbe1fc21eaf202155114a46cc799ff7a91f
+    ru_path: ru/source/bmm-skills/4-implementation/bmad-code-review/customize.toml
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/4-implementation/bmad-code-review/SKILL.md
+    upstream_digest: c617d9055cd4bde9b30fa36ef1778409a5295460ad6272982a417e038ff31146
+    ru_path: ru/source/bmm-skills/4-implementation/bmad-code-review/SKILL.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/4-implementation/bmad-code-review/steps/step-01-gather-context.md
+    upstream_digest: 9a3847b4e9f5ed9b5452f48023a63266b3438ad2c03661e25f3eae19e64831f0
+    ru_path: ru/source/bmm-skills/4-implementation/bmad-code-review/steps/step-01-gather-context.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/4-implementation/bmad-code-review/steps/step-02-review.md
+    upstream_digest: 0626170e7a59bb60c57181ab41bcff59c8402ea75f427d6905118e6b9750ae4f
+    ru_path: ru/source/bmm-skills/4-implementation/bmad-code-review/steps/step-02-review.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/4-implementation/bmad-code-review/steps/step-03-triage.md
+    upstream_digest: fe0004375a1e5bfaa12b3de8e845053ae2542245b767169833101d453b363485
+    ru_path: ru/source/bmm-skills/4-implementation/bmad-code-review/steps/step-03-triage.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/4-implementation/bmad-code-review/steps/step-04-present.md
+    upstream_digest: 4cb1433149f0c408cff976fdcdf92f13a067490b5d4703c64aaefcf6eea10fd1
+    ru_path: ru/source/bmm-skills/4-implementation/bmad-code-review/steps/step-04-present.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/4-implementation/bmad-dev-story/checklist.md
+    upstream_digest: 277b5b2157d37162ed6eb1b4cdfe08bb4100fe719994a8ac8d019339a458995b
+    ru_path: ru/source/bmm-skills/4-implementation/bmad-dev-story/checklist.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/4-implementation/bmad-dev-story/customize.toml
+    upstream_digest: fba7237e4dc8177f260eba099d8a150151d404e5ca152700ce76b54060526690
+    ru_path: ru/source/bmm-skills/4-implementation/bmad-dev-story/customize.toml
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/4-implementation/bmad-dev-story/SKILL.md
+    upstream_digest: dd0854e6b42af353a63083336343df4301293bfc78d307403a0854a4cb482bda
+    ru_path: ru/source/bmm-skills/4-implementation/bmad-dev-story/SKILL.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/4-implementation/bmad-quick-dev/compile-epic-context.md
+    upstream_digest: b02345c6be80db6e429384bb108f3cb66547622edde43d42c498283322633dc3
+    ru_path: ru/source/bmm-skills/4-implementation/bmad-quick-dev/compile-epic-context.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/4-implementation/bmad-quick-dev/customize.toml
+    upstream_digest: 1afbf2aa30b7b64ef54f270c653bc0fc8cfc6b819d35b4ff55c160b8759e6c66
+    ru_path: ru/source/bmm-skills/4-implementation/bmad-quick-dev/customize.toml
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/4-implementation/bmad-quick-dev/SKILL.md
+    upstream_digest: b3fd571289023328d71fb172434432a897ae5048711782d41a4b0e6cdd2af2a5
+    ru_path: ru/source/bmm-skills/4-implementation/bmad-quick-dev/SKILL.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/4-implementation/bmad-quick-dev/spec-template.md
+    upstream_digest: 487c3f3452077635d1232b77d9deae5e777b07d33ed95421b1e97740a0105c73
+    ru_path: ru/source/bmm-skills/4-implementation/bmad-quick-dev/spec-template.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/4-implementation/bmad-quick-dev/step-01-clarify-and-route.md
+    upstream_digest: 4b97ae77da087dad53987bb88c31c201404ead3df139ffb9a732d57ebb35c089
+    ru_path: ru/source/bmm-skills/4-implementation/bmad-quick-dev/step-01-clarify-and-route.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/4-implementation/bmad-quick-dev/step-02-plan.md
+    upstream_digest: b24978d17800e786695168d8054f90f9a54def36f6e49c674a621c90c5db501a
+    ru_path: ru/source/bmm-skills/4-implementation/bmad-quick-dev/step-02-plan.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/4-implementation/bmad-quick-dev/step-03-implement.md
+    upstream_digest: 88d95ac3c7fea6ba9a77ed4407722b1a23bc24ae1f4475ce30d1bf5660919c81
+    ru_path: ru/source/bmm-skills/4-implementation/bmad-quick-dev/step-03-implement.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/4-implementation/bmad-quick-dev/step-04-review.md
+    upstream_digest: 63afa2cbd8ee736c0c0813c5deba28d942b0a668570cf81d2a0b079c32edd7ba
+    ru_path: ru/source/bmm-skills/4-implementation/bmad-quick-dev/step-04-review.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/4-implementation/bmad-quick-dev/step-05-present.md
+    upstream_digest: fda340fc6f5d935fabeefa770bc5d66a4c44ef5e0928acb56b1f90a560a423ab
+    ru_path: ru/source/bmm-skills/4-implementation/bmad-quick-dev/step-05-present.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/4-implementation/bmad-quick-dev/step-oneshot.md
+    upstream_digest: a67666579aa5c68234b5a74594d528036981b9c76405c607cd47b8c6543c2832
+    ru_path: ru/source/bmm-skills/4-implementation/bmad-quick-dev/step-oneshot.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/4-implementation/bmad-quick-dev/sync-sprint-status.md
+    upstream_digest: f1ce35a6415f7795e4b7c88acacb003732077bbcba9b4f4c86c54a7c77a99a60
+    ru_path: ru/source/bmm-skills/4-implementation/bmad-quick-dev/sync-sprint-status.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/4-implementation/bmad-sprint-status/customize.toml
+    upstream_digest: 33bcb55e2e66bfa21b369605e6fc61003566763540d7583b50184ee6a09590fd
+    ru_path: ru/source/bmm-skills/4-implementation/bmad-sprint-status/customize.toml
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmad-release/src/bmm-skills/4-implementation/bmad-sprint-status/SKILL.md
+    upstream_digest: 54a2d9e6120cfacda7aa39b90621da219d347ede9997c8861347ae08c272d56e
+    ru_path: ru/source/bmm-skills/4-implementation/bmad-sprint-status/SKILL.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmadrus/bundled/ru/source/module-help/agents-ru.md
+    upstream_digest: 030a9d21f6b10f806a87e850a4b581beea8be111fb8adb79a90ebe939148ac35
+    ru_path: ru/source/module-help/agents-ru.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmadrus/bundled/ru/source/README.md
+    upstream_digest: 7e7d6f0174af0ba3fcd8c99b9d65fe0df32c50047a7cfabe600bd8d851f20051
+    ru_path: ru/source/README.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmadrus/bundled/ru/source/templates/onboarding-stub.md
+    upstream_digest: 0bbd271868289bc1f05071b7d4edc7be76b4d027201fc22980acf4536de57376
+    ru_path: ru/source/templates/onboarding-stub.md
+    status: mapped
+    glossary_term_ids:
+      - skill
+  - upstream_path: bmadrus/bundled/ru/source/workflows/product-brief-outline.md
+    upstream_digest: 4936bccf69fcab1e3439752e70244099c74fa3a4991aad56da8fe86c33ccb06d
+    ru_path: ru/source/workflows/product-brief-outline.md
+    status: mapped
+    glossary_term_ids:
+      - skill

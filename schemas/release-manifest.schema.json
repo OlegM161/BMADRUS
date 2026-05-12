@@ -1,0 +1,25 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "https://bmadrus.local/schemas/release-manifest.schema.json",
+	"title": "BMADRUS release manifest",
+	"type": "object",
+	"additionalProperties": false,
+	"required": [
+		"releaseVersion",
+		"upstreamRef",
+		"upstreamDigest",
+		"mappingVersion",
+		"mappingDigest",
+		"glossaryDigest",
+		"bundleDigest"
+	],
+	"properties": {
+		"releaseVersion": { "type": "string", "minLength": 1 },
+		"upstreamRef": { "type": "string", "minLength": 1 },
+		"upstreamDigest": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+		"mappingVersion": { "type": "string", "minLength": 1 },
+		"mappingDigest": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+		"glossaryDigest": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+		"bundleDigest": { "type": "string", "minLength": 1 }
+	}
+}

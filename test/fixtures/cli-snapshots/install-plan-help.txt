@@ -1,0 +1,11 @@
+Usage: bmadrus-install plan [options]
+
+Показать план копирования управляемых файлов без записи в цель
+
+Опции:
+  -t, --target <dir>
+  -m, --manifest <file>   (по умолчанию:
+                         "D:\\proj\\2026\\BMAD\\BMADRUS\\config\\managed-paths.example.yaml")
+  --stub <dir>            (по умолчанию:
+                         "D:\\proj\\2026\\BMAD\\BMADRUS\\fixtures\\stub-layer")
+  -h, --help             Показать справку для команды

@@ -1,0 +1,7 @@
+# Фрагмент эталона: sprint-status (RU-комментарии)
+# Toolkit: BMADRUS (локализованный жизненный цикл MVP)
+# Назначение: второй baseline-файл — другая фаза lifecycle (планирование/реализация), см. README.
+
+development_status:
+  epic-sample: in-progress
+  9-9-sample-story: ready-for-dev

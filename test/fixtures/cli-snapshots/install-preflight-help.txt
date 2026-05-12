@@ -1,0 +1,12 @@
+Usage: bmadrus-install preflight [options]
+
+Проверить UTF-8 stub, манифест managed-paths и возможность записи в целевой
+проект
+
+Опции:
+  -t, --target <dir>     корень целевого проекта
+  -m, --manifest <file>  managed-paths YAML (по умолчанию:
+                         "D:\\proj\\2026\\BMAD\\BMADRUS\\config\\managed-paths.example.yaml")
+  --stub <dir>           каталог stub-layer (по умолчанию:
+                         "D:\\proj\\2026\\BMAD\\BMADRUS\\fixtures\\stub-layer")
+  -h, --help             Показать справку для команды

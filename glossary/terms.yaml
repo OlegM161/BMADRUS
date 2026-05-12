@@ -1,0 +1,45 @@
+# Машиночитаемый канон терминов BMADRUS (Эпик 3). Поля — camelCase в смысле ключей JSON-схемы ниже.
+version: "1"
+
+terms:
+  - id: agent
+    russianLabel: агент
+    forbiddenAlternatives:
+      - "BMAD agent"
+      - "upstream agent"
+
+  - id: workflow
+    russianLabel: рабочий процесс (workflow)
+    forbiddenAlternatives:
+      - "run workflow"
+      - "execute workflow"
+
+  - id: skill
+    russianLabel: навык
+    forbiddenAlternatives:
+      - "invoke skill"
+
+  - id: glossary
+    russianLabel: глоссарий
+    forbiddenAlternatives:
+      - "glossary mismatch"
+
+  - id: install
+    russianLabel: установка
+    forbiddenAlternatives:
+      - "perform install"
+
+  - id: rollback
+    russianLabel: откат
+    forbiddenAlternatives:
+      - "rollback failed"
+
+  - id: mapping
+    russianLabel: таблица соответствий (mapping)
+    forbiddenAlternatives:
+      - "mapping file invalid"
+
+  - id: managed-paths
+    russianLabel: управляемые пути
+    forbiddenAlternatives:
+      - "managed paths violation"

@@ -1,0 +1,16 @@
+{
+	"$schema": "https://raw.githubusercontent.com/DavidAnson/markdownlint/main/schema/markdownlint-config-schema.json",
+	"comment": "Релиз (NFR4): ужесточено vs 2026-05 — включены MD041/MD025/MD051 (заголовки и ссылки); длинные строки и таблицы по-прежнему смягчены для legacy-корпуса.",
+	"default": true,
+	"MD013": false,
+	"MD060": false,
+	"MD033": false,
+	"MD024": false,
+	"MD036": false,
+	"MD001": false,
+	"MD032": false,
+	"MD022": false,
+	"MD026": false,
+	"MD031": false,
+	"MD040": false
+}

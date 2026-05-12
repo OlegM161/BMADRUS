@@ -1,0 +1,47 @@
+{
+  "name": "bmadrus-toolkit",
+  "version": "0.0.0-mvp",
+  "private": true,
+  "description": "Русская редакция BMAD — контури установки и валидации",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "bmadrus": "node scripts/repo-cli.mjs",
+    "validate:glossary": "node scripts/validate-glossary.mjs",
+    "validate:glossary:content": "node scripts/validate-glossary.mjs --content-only",
+    "build:ru": "node scripts/build.mjs",
+    "validate:managed-paths": "node scripts/validate-managed-paths.mjs config/managed-paths.example.yaml",
+    "preflight": "node scripts/install-cli.mjs preflight",
+    "plan": "node scripts/install-cli.mjs plan",
+    "apply": "node scripts/install-cli.mjs apply",
+    "verify": "node scripts/install-cli.mjs verify",
+    "rollback": "node scripts/install-cli.mjs rollback",
+    "smoke:install": "node scripts/smoke-install.mjs",
+    "test:baseline": "node scripts/compare-baseline-lifecycle.mjs --check",
+    "test": "node --test --test-concurrency=1 ./test/validate-managed-paths.test.mjs ./test/install-flow.test.mjs ./test/repo-cli-help.test.mjs ./test/mapping-validate.test.mjs ./test/upstream-lock.test.mjs ./test/drift-report.test.mjs ./test/repo-cli-epic2.test.mjs ./test/cli-snapshots.test.mjs ./test/validate-glossary-and-build.test.mjs ./test/baseline-lifecycle.test.mjs ./test/release-check.test.mjs",
+    "sync:mapping-digests-from-lock": "node scripts/sync-mapping-digests-from-lock.mjs",
+    "validate:mapping": "node scripts/validate-mapping.mjs",
+    "validate:upstream-lock": "node scripts/validate-upstream-lock.mjs",
+    "upstream:update-lock": "node scripts/update-upstream-lock.mjs",
+    "snapshot:populate-from-mapping": "node scripts/populate-snapshot-from-mapping.mjs",
+    "lint:markdown": "node node_modules/markdownlint-cli/markdownlint.js -i \"**/prompts/**\" \"ru/source/**/*.md\" \"docs/**/*.md\"",
+    "release-check": "node scripts/release-check.mjs",
+    "release:metadata": "node scripts/release-metadata.mjs",
+    "notice:generate": "node scripts/generate-notice.mjs",
+    "make:bundle": "node scripts/make-bundle.mjs",
+    "check:a11y": "node scripts/check-showcase-a11y.mjs"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "commander": "^12.1.0",
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {
+    "axe-core": "^4.11.4",
+    "jsdom": "^29.1.1",
+    "markdownlint-cli": "^0.48.0"
+  }
+}

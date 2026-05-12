@@ -1,0 +1,13 @@
+Usage: bmadrus-install apply [options]
+
+Применить план установки после явного подтверждения (--yes)
+
+Опции:
+  -t, --target <dir>
+  -m, --manifest <file>   (по умолчанию:
+                         "D:\\proj\\2026\\BMAD\\BMADRUS\\config\\managed-paths.example.yaml")
+  --stub <dir>            (по умолчанию:
+                         "D:\\proj\\2026\\BMAD\\BMADRUS\\fixtures\\stub-layer")
+  --yes                  подтверждение записи (обязательно)
+  --force                разрешить перезапись при drift managed-файлов (опасно)
+  -h, --help             Показать справку для команды
